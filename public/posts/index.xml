@@ -2,19 +2,19 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Posts on 2218crew</title>
-    <link>http://localhost:1313/posts/</link>
+    <link>https://2218crew.site/posts/</link>
     <description>Recent content in Posts on 2218crew</description>
     <generator>Hugo -- 0.156.0</generator>
     <language>ru-ru</language>
     <managingEditor>v0@2218crew.site (V0)</managingEditor>
     <webMaster>v0@2218crew.site (V0)</webMaster>
     <lastBuildDate>Thu, 01 Jan 2026 00:00:00 +0000</lastBuildDate>
-    <atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://2218crew.site/posts/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Привет, мир!</title>
-      <link>http://localhost:1313/posts/privet-mir/</link>
+      <link>https://2218crew.site/posts/privet-mir/</link>
       <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate><author>v0@2218crew.site (V0)</author>
-      <guid>http://localhost:1313/posts/privet-mir/</guid>
+      <guid>https://2218crew.site/posts/privet-mir/</guid>
       <description>Мой первый пост в блоге</description>
     </item>
   </channel>
