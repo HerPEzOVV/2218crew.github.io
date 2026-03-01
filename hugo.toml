@@ -1,0 +1,45 @@
+baseURL = "https://2218crew.site/"
+languageCode = "ru-ru"
+title = "2218crew"
+theme = "PaperMod"
+
+# 👇 Новый формат автора для Hugo 0.156+
+[params.author]
+  name = "V0"
+  email = "v0@2218crew.site"
+
+[params]
+  env = "production"
+  ShowReadingTime = true
+  ShowShareButtons = true
+  ShowCodeCopyButtons = true
+  ShowRssButtonInSectionTermList = true
+  UseHugoToc = true
+  disableSpecial1stPost = true
+  disableScrollToTop = false
+  comments = false
+  hidemeta = false
+  hideSummary = false
+  showtoc = false
+  disableAnchoredHeadings = false
+
+[params.homeInfoParams]
+  Title = "Привет, я V0 👋"
+  Content = "Добро пожаловать в мой блог. Пишу про код, технологии и всё интересное."
+
+[[menu.main]]
+  name = "Блог"
+  url = "/posts/"
+  weight = 1
+
+[[menu.main]]
+  name = "Обо мне"
+  url = "/about/"
+  weight = 2
+
+# 👇 Настройки выводов (включая RSS)
+[outputs]
+  home = ["HTML", "RSS"]
+  page = ["HTML"]
+  section = ["HTML", "RSS"]
+  taxonomy = ["HTML", "RSS"]
